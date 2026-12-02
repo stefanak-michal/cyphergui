@@ -4,6 +4,8 @@
 
 User friendly GUI administration tool for graph databases with bolt protocol support. Usable without knowledge of cypher query language.
 
+:coffee: Maintained by the creator of [Helmly.eu](https://helmly.eu/). It is a lightweight CRM, time-tracker, and invoicing tool built specifically for solo freelancers.
+
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/Z8Z5ABMLW)
 
 [![GitHub Actions Workflow Status](https://img.shields.io/github/actions/workflow/status/stefanak-michal/cyphergui/auto-deploy.yml)](https://github.com/stefanak-michal/cyphergui/actions/workflows/auto-deploy.yml)

@@ -4,7 +4,8 @@
 
 User friendly GUI administration tool for graph databases with bolt protocol support. Usable without knowledge of cypher query language.
 
-:coffee: Maintained by the creator of [Helmly.eu](https://helmly.eu/). It is a lightweight CRM, time-tracker, and invoicing tool built specifically for solo freelancers.
+> [!TIP]
+> **Freelancing in PHP?** I also build [Helmly.eu](https://helmly.eu/?utm_source=github&utm_medium=readme&utm_campaign=php-bolt-driver) - a lightweight all-in-one CRM, time tracker, task board, and PDF invoicing workspace for solo freelancers (2.90 €/mo, 14-day free trial).
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/Z8Z5ABMLW)
 

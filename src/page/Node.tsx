@@ -51,7 +51,9 @@ const Node: React.FC<INodeProps> = props => {
             const response = await db.query(
                 'MATCH (n) WHERE ' +
                     db.fnId() +
-                    ' = $id OPTIONAL MATCH (n)-[r]-(a) RETURN n, collect(DISTINCT r) AS r, collect(DISTINCT a) AS a',
+                    ' = $id OPTIONAL MATCH (n)-[r]-(a) WITH n, r, a ORDER BY ' +
+                    db.fnId('r') +
+                    ' RETURN n, collect(DISTINCT r) AS r, collect(DISTINCT a) AS a',
                 {
                     id: props.id,
                 },
